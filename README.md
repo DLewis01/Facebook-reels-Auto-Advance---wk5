@@ -1,6 +1,6 @@
 Have you ever been watching facebook reels and stepped away from your computer only to have it mindlessly repeats the same reel forever? Or would you just like to have the reels auto advance without you needing to interact with the interface so you can have them playing in the corner of your screen while you do other things? This script solves that problem.
 
-To run this, you'll need to install Tamper Monkey to give you control over your DOM.
+To run this, you'll need to install Tamper Monkey to give you control over your browser DOM. 
 Tampermonkey is a popular browser extension that lets you run custom user scripts to modify webpage layouts, add new features, or automate tasks on sites you visit.
 
 Installation:
